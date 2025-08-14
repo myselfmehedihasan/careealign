@@ -1,12 +1,55 @@
-# React + Vite
+# CareerAlign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**CareerAlign** is a dynamic platform designed to empower professionals to navigate and enhance their careers. Whether you're entering the job market, seeking a career transition, or aiming to optimize your professional journey, CareerAlign provides tailored tools and insights to guide you.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [https://careeralign.netlify.app](https://careeralign.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **AI-Powered Resume Builder:** Create a professional resume that highlights your strengths and experiences.  
+- **ATS Resume Checker:** Ensure your resume passes Applicant Tracking Systems effortlessly.  
+- **Career Path Exploration:** Discover potential career paths aligned with your skills and aspirations.  
+- **Personalized Career Insights:** Receive tailored advice and resources to support your career growth.
+
+---
+
+## Why CareerAlign?
+
+- **Tailored Guidance:** Designed to provide relevant resources for career development.  
+- **User-Friendly Interface:** Navigate the platform with ease.  
+- **Comprehensive Tools:** Access a suite of tools to support every stage of your career journey.
+
+---
+
+## Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS  
+- **Deployment:** Netlify  
+- **Other Tools:** [Optional: list any APIs or libraries you used]
+
+---
+
+## Screenshots
+
+### Desktop View
+
+![Desktop View](./public/desktop.png)
+
+### Mobile View
+
+![Mobile View](./public/mobile.png)
+
+> **Note:** Replace the mockup images above with your actual screenshots placed inside device frames. Create a `screenshots` folder in your repository and add the images there.
+
+---
+
+## Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/myselfmehedihasan/careealign.git
