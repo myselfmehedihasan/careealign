@@ -3,10 +3,10 @@ import React from "react";
 const Footer = () => {
   return (
     <div>
-      <footer className="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+      <footer className="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4 mt-12">
         <aside>
           <p>
-            Copyright © {new Date().getFullYear()} - All right reserved by Mehedi Hasan
+            Copyright © {new Date().getFullYear()} - All right reserved by <a className="hover:underline" href="https://www.linkedin.com/in/myselfmehedihasan/">Mehedi Hasan</a>
           </p>
         </aside>
       </footer>

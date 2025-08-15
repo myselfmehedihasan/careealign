@@ -1,18 +1,17 @@
+// src/App.jsx
+import React from "react";
+import { Outlet } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 
-import './App.css'
-import ATSResumeOptimizer from './components/ATSResumeOptimizer'
-import Footer from './components/Footer'
-import Navbar from './components/Navber'
-
-function App() {
-
+export default function App() {
   return (
-    <>
-    {/* <Navbar></Navbar> */}
-       <ATSResumeOptimizer />
-       <Footer></Footer>
-    </>
-  )
+    <div className="flex flex-col min-h-screen">
+      <Navbar />
+      <main className="flex-grow">
+        <Outlet /> {/* This renders the routed pages */}
+      </main>
+      <Footer />
+    </div>
+  );
 }
-
-export default App
